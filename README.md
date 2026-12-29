@@ -1,5 +1,12 @@
 # Video Consultation Platform
 
+## Screenshots
+
+![Home screen](screenshots/home.png)
+
+![Mobile view](screenshots/mobile.png)
+
+
 A modern, secure video consultation platform built with Next.js, React, and WebRTC. This project was extracted from the [sanhome repository](https://github.com/nourhb/sanhome.git) and simplified to focus on video consultation functionality.
 
 ## Features
